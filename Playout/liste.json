@@ -1,0 +1,66 @@
+[
+ {
+  "Baslik": "Haber Bülteni",
+  "Dosya": "C:\\ProgramData\\vizrt\\Viz3\\clip\\PLAYOUT_TEST\\HABER_A.avi",
+  "Sure": 20,
+  "Logo": true,
+  "Isaret": "7+",
+  "AzSonra": true
+ },
+ {
+  "Baslik": "Kanal Tanıtımı",
+  "Dosya": "C:\\ProgramData\\vizrt\\Viz3\\clip\\PLAYOUT_TEST\\kanaltanitim10sn.avi",
+  "Sure": 0,
+  "Logo": false,
+  "Isaret": "",
+  "AzSonra": false
+ },
+ {
+  "Baslik": "Reklam 10 sn",
+  "Dosya": "C:\\ProgramData\\vizrt\\Viz3\\clip\\PLAYOUT_TEST\\10snreklam.avi",
+  "Sure": 0,
+  "Logo": false,
+  "Isaret": "",
+  "AzSonra": false
+ },
+ {
+  "Baslik": "Reklam 15 sn",
+  "Dosya": "C:\\ProgramData\\vizrt\\Viz3\\clip\\PLAYOUT_TEST\\15snvideo.avi",
+  "Sure": 0,
+  "Logo": false,
+  "Isaret": "",
+  "AzSonra": false
+ },
+ {
+  "Baslik": "Reklam 20 sn",
+  "Dosya": "C:\\ProgramData\\vizrt\\Viz3\\clip\\PLAYOUT_TEST\\20snvideo.avi",
+  "Sure": 0,
+  "Logo": false,
+  "Isaret": "",
+  "AzSonra": false
+ },
+ {
+  "Baslik": "Gündem Özel",
+  "Dosya": "C:\\ProgramData\\vizrt\\Viz3\\clip\\PLAYOUT_TEST\\HABER_B.avi",
+  "Sure": 15,
+  "Logo": true,
+  "Isaret": "13+",
+  "AzSonra": true
+ },
+ {
+  "Baslik": "Akşam Programı",
+  "Dosya": "C:\\ProgramData\\vizrt\\Viz3\\clip\\PLAYOUT_TEST\\PROGRAM_1.avi",
+  "Sure": 30,
+  "Logo": true,
+  "Isaret": "7+",
+  "AzSonra": false
+ },
+ {
+  "Baslik": "Uzun Program (tam video)",
+  "Dosya": "C:\\ProgramData\\vizrt\\Viz3\\clip\\PLAYOUT_TEST\\testvidoesu.avi",
+  "Sure": 621.64,
+  "Logo": true,
+  "Isaret": "7+",
+  "AzSonra": false
+ }
+]
